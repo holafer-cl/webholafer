@@ -21,7 +21,7 @@ Se define fundamentalmente como **un elemento activo en un [[sistema]] o [[red]]
 	- *Agentes racionales:* Poseen habilidades precisas, creencias y una representación parcial de su entorno, especialmente de los demás agentes dentro del sistema.
 	- *Agentes intencionales:* En el nivel más alto, poseen metas explícitas, planes específicos que les permiten cumplirlas, así como la posibilidad de comprometerse con tareas específicas que están obligados a llevar a cabo, o de contratar a otros agentes para ejecutar ciertas acciones.
 
-- **Propiedades constitutivas del modelo (Ferber, 1999):** Una entidad virtual o física se define por nueve propiedades [^1]:
+- **Propiedades constitutivas del [[modelo]] (Ferber, 1999):** Una entidad virtual o física se define por nueve propiedades [^1]:
 	1. Es capaz de actuar en un entorno.
 	2. Puede comunicarse directamente con otros agentes.
 	3. Está impulsada por un conjunto de tendencias (en forma de objetivos individuales o de una función de satisfacción/supervivencia que intenta optimizar).

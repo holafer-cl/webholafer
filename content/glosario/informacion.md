@@ -11,7 +11,7 @@ aliases:
   - información
 ---
 
-Literalmente, «aquello que se forma dentro». Pero de manera más adecuada: el equivalente o la capacidad de algo para realizar **trabajo organizacional**; la diferencia entre dos formas de **organización** o entre dos estados de **incertidumbre** antes y después de haber recibido un mensaje; así como también el grado en que una **variable** de un **[[sistema]]** depende de, o está restringida por, otra [^1].
+Literalmente, «aquello que se forma dentro». Pero de manera más adecuada: el equivalente o la capacidad de algo para realizar **trabajo organizacional**; la diferencia entre dos formas de **[[organizacion|organización]]** o entre dos estados de **incertidumbre** antes y después de haber recibido un mensaje; así como también el grado en que una **variable** de un **[[sistema]]** depende de, o está restringida por, otra [^1].
 
 [^1]: Krippendorff, K. (1986). A dictionary of cybernetics. Information. The American Society for Cybernetics. https://asc-cybernetics.org/publications/Krippendorff/A_Dictionary_of_Cybernetics.pdf
 

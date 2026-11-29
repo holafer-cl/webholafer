@@ -23,6 +23,6 @@ Una rama de la filosofía preocupada por lo que realmente existe, en oposición 
 > - **Base:** Es la realización material (físico-energética) en el espacio-tiempo, anterior a cualquier [[distincion|distinción]] [[cognicion|cognitiva]], en base al **monismo físico-energético**.
 
 > [!note] Desambiguación técnica:
-> En ciencias de la computación, bases de datos y bioinformática (p. ej., *Gene Ontology*), el término se utiliza de forma técnica para referirse a vocabularios controlados y modelos semánticos [^2]. Desde un rigor sistémico, dichas aplicaciones no constituyen ontología en sentido estricto, sino herramientas **epistemológicas y metodológicas** (constructos del observador para ordenar distinciones).
+> En ciencias de la computación, bases de datos y bioinformática (p. ej., *Gene Ontology*), el término se utiliza de forma técnica para referirse a vocabularios controlados y [[modelo|modelos]] semánticos [^2]. Desde un rigor sistémico, dichas aplicaciones no constituyen ontología en sentido estricto, sino herramientas **epistemológicas y metodológicas** (constructos del observador para ordenar distinciones).
 
 [^2]: Ozsu, M. T., & Liu, L. (Eds.). (2009). Encyclopedia of database systems (2009th ed.). Ontology. New York, NY: Springer. https://doi.org/10.1007/978-0-387-39940-9

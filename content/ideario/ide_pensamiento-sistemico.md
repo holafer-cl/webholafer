@@ -16,7 +16,7 @@ Desde la **visión sistémica de la vida**, el pensamiento sistémico posee ocho
 
 ## 1. Desplazamiento de la perspectiva de las partes al todo
 
-La primera, y más general, característica del pensamiento sistémico es el desplazamiento de la perspectiva de las partes al todo. **Los [[sistema|sistemas]] vivos son todos integrados cuyas propiedades no pueden reducirse a las de sus partes más pequeñas**. Sus propiedades esenciales, o «sistémicas», son propiedades del todo que ninguna de las partes posee. Surgen de patrones de organización que son característicos de una clase particular de sistemas. Las propiedades sistémicas se destruyen cuando un sistema es disecado, ya sea **física o conceptualmente**, en elementos aislados.
+La primera, y más general, característica del pensamiento sistémico es el desplazamiento de la perspectiva de las partes al todo. **Los [[sistema|sistemas]] vivos son todos integrados cuyas propiedades no pueden reducirse a las de sus partes más pequeñas**. Sus propiedades esenciales, o «sistémicas», son propiedades del todo que ninguna de las partes posee. Surgen de patrones de [[organizacion|organización]] que son característicos de una clase particular de sistemas. Las propiedades sistémicas se destruyen cuando un sistema es disecado, ya sea **física o conceptualmente**, en elementos aislados.
 
 ## 2. Multidisciplinariedad inherente
 
@@ -60,7 +60,7 @@ En el enfoque epistémico de la ciencia, la naturaleza es vista como una red int
 
 Lo que permite convertir el enfoque sistémico en una ciencia propiamente dicha es el descubrimiento de que existe el conocimiento aproximado. Esta comprensión es crucial para toda la ciencia contemporánea. El paradigma mecanicista se basa en la creencia cartesiana en la certeza del conocimiento científico. En el paradigma sistémico se reconoce que todos los conceptos y teorías científicas son limitados y aproximados. La ciencia nunca puede proporcionar una comprensión completa y definitiva. En la ciencia, para decirlo sin rodeos, nunca tratamos con la verdad, en el sentido de una correspondencia exacta entre nuestras descripciones y los fenómenos descritos. **Siempre tratamos con un conocimiento limitado y aproximado.**
 
-Esto puede sonar desalentador, pero durante el último siglo los científicos se han acostumbrado mucho a la naturaleza aproximada del conocimiento científico. De hecho, el que podamos formular **modelos y teorías aproximados pero eficaces** para describir una red interminable de fenómenos interconectados, y que seamos capaces de **mejorar nuestras aproximaciones con el tiempo**, ha sido una fuente de confianza y fortaleza en la comunidad científica.
+Esto puede sonar desalentador, pero durante el último siglo los científicos se han acostumbrado mucho a la naturaleza aproximada del conocimiento científico. De hecho, el que podamos formular **[[modelo|modelos]] y teorías aproximados pero eficaces** para describir una red interminable de fenómenos interconectados, y que seamos capaces de **mejorar nuestras aproximaciones con el tiempo**, ha sido una fuente de confianza y fortaleza en la comunidad científica.
 
 > [!info] Características de los sistemas vivos (vida biológica)
 > 1. Un sistema vivo es abierto material y energéticamente; es una estructura disipativa operando lejos del equilibrio. Existe un flujo continuo de energía y materia a través del sistema.

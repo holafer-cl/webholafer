@@ -15,7 +15,7 @@ aliases:
 
 Complejo de condiciones bióticas, climáticas, edáficas y de otro tipo que constituyen el hábitat inmediato de un [[organismo]]; medios físico, químico y biológico de un organismo en un tiempo dado; entorno [^1].
 
-- **En cibernética (Krippendorff, 1986) [^2]:**
+- **En [[cibernetica|cibernética]] (Krippendorff, 1986) [^2]:**
   1. El [[sistema]] de cosas, condiciones o influencias circundantes, especialmente aquellas que afectan la existencia o el desarrollo de alguien, algo u otro sistema ($\rightarrow$ hábitat).
   2. El arte de rodear o circundar (*environing*).
   3. El estado de estar rodeado o circundado (*being environed*).
@@ -26,7 +26,7 @@ Complejo de condiciones bióticas, climáticas, edáficas y de otro tipo que con
 
   - **Tipos de entornos (*Types of environments*) (Mason, 1979):**
     1. **Plácido, aleatorizado (*Placid, randomized*):** Metas y agentes nocivos (*noxiants*) relativamente invariables en sí mismos y distribuidos aleatoriamente; no existe diferencia entre táctica y estrategia, y las unidades pueden existir adaptativamente de forma aislada y pequeña.
-    2. **Plácido, agrupado (*Placid, clustered*):** Estático, pero las metas y los agentes nocivos no están distribuidos aleatoriamente sino agrupados de ciertas maneras; surge la necesidad de distinguir estrategia de táctica y las organizaciones tienden a crecer, jerarquizarse y centralizar el control y la coordinación.
+    2. **Plácido, agrupado (*Placid, clustered*):** Estático, pero las metas y los agentes nocivos no están distribuidos aleatoriamente sino agrupados de ciertas maneras; surge la necesidad de distinguir estrategia de táctica y las [[organizacion|organizaciones]] tienden a crecer, jerarquizarse y centralizar el control y la coordinación.
     3. **Perturbado, reactivo (*Disturbed, reactive*):** Dinámico en lugar de estático; entorno agrupado en el que existe más de un sistema del mismo tipo cuyos objetos son los mismos o relevantes para los demás, compitiendo por mejorar sus propias posibilidades y obstaculizándose mutuamente, lo que lleva a descentralizar el control operativo o acordar términos de estabilidad.
     4. **Campos turbulentos (*Turbulent fields*):** Dinámico en un segundo sentido, donde las propiedades dinámicas surgen no solo de la interacción entre sistemas componentes identificables, sino del campo mismo debido a la complejidad y carácter múltiple de las interconexiones causales; en este nivel el concepto de eficiencia es sustituido por los de supervivencia y efectividad.
 

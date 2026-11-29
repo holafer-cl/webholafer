@@ -14,7 +14,7 @@ Cualquier acción o respuesta observable de un [[organismo]]; respuesta de un or
 
 [^1]: Lincoln, R. J., Boxshall, G. A., & Clark, P. F. (2009). Diccionario de Ecologia, Evolucion y Taxonomia. Comportamiento. 2nd ed.; E. C. T. Isoard & A. C. Dominguez Reyes, Trans. Fondo de Cultura Economica. ISBN: 978-607-16-0041-7
 
-- **En cibernética (Krippendorff, 1986) [^2]:** Sucesión de estados (Ashby) que comienza con el primero y termina con el último observado; protocolo de los cambios de un [[sistema]] observado de un estado al siguiente. Ya sea identificado por su nombre, descrito en términos de una transformación o función, o representado por un dispositivo generativo, debe referirse en última instancia a, o reproducir, una secuencia de estados o una trayectoria en el espacio.
+- **En [[cibernetica|cibernética]] (Krippendorff, 1986) [^2]:** Sucesión de estados (Ashby) que comienza con el primero y termina con el último observado; protocolo de los cambios de un [[sistema]] observado de un estado al siguiente. Ya sea identificado por su nombre, descrito en términos de una transformación o función, o representado por un dispositivo generativo, debe referirse en última instancia a, o reproducir, una secuencia de estados o una trayectoria en el espacio.
 - **En teoría de sistemas (François / BCSSS, 2020) [^3]:**
   1. Sistema de acciones interconectadas y convenientes (*expedient*) llevadas a cabo por un organismo (UNESCO-UNEP, 1983).
   2. Secuencia o patrón repetitivo de acciones u operaciones, y estados resultantes, característico de un sistema específico (aplicable tanto a sistemas no vivos como a sociedades de organismos).

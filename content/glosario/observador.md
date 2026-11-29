@@ -9,7 +9,7 @@ tags:
 aliases: []
 ---
 
-Se define como **cualquier [[organismo]] [[cognicion|cognitivo]] capaz de adquirir cierto grado de consciencia y obtener alguna comprensión de su [[ambiente|entorno]] (*environment*) y de su medio interno (*invironment*)**, operando fundamentalmente haciendo [[distincion|distinciones]], en función de su propia organización interna, física y/o cerebral-mental (von Foerster, Maturana y Varela) [^1].
+Se define como **cualquier [[organismo]] [[cognicion|cognitivo]] capaz de adquirir cierto grado de consciencia y obtener alguna comprensión de su [[ambiente|entorno]] (*environment*) y de su medio interno (*invironment*)**, operando fundamentalmente haciendo [[distincion|distinciones]], en función de su propia [[organizacion|organización]] interna, física y/o cerebral-mental (von Foerster, Maturana y Varela) [^1].
 
 [^1]: Bertalanffy Center for the Study of Systems Science (2020). Observer. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=OBSERVER
 
@@ -17,7 +17,7 @@ Se define como **cualquier [[organismo]] [[cognicion|cognitivo]] capaz de adquir
 
 - **Participación y [[acoplamiento]] cibernético:** Al seleccionar elementos del conjunto de todas sus observaciones posibles, el observador actúa como un «participante» (Wheeler, citado en Peat, 1988, p. 37). En síntesis, «al realizar una observación, el observador opera como un sistema cibernético de control y comunicación para el sistema observado» (Glanville, 1979), el cual reacciona al acto de observación y «ya no puede pensarse como un sistema independiente y aislado en el sentido científico clásico».
 
-- **Cualidades internas y complementariedad:** Desde la cibernética de segundo orden, *«las cualidades que creemos encontrar en los objetos residen dentro del observador»* (von Foerster, 1992; p. ej., la supuesta «obscenidad» de una imagen dice algo sobre quien la observa, no sobre la imagen misma). Su génesis remite a la autopoiesis y el cierre organizacional. Paralelamente, *«el observador y su entorno son complementarios»* (Gibson, 1986).
+- **Cualidades internas y complementariedad:** Desde la [[cibernetica|cibernética de segundo orden]], *«las cualidades que creemos encontrar en los objetos residen dentro del observador»* (von Foerster, 1992; p. ej., la supuesta «obscenidad» de una imagen dice algo sobre quien la observa, no sobre la imagen misma). Su génesis remite a la autopoiesis y el cierre organizacional. Paralelamente, *«el observador y su entorno son complementarios»* (Gibson, 1986).
 
 - **Relatividad sistémica e incompletitud:** Todo [[sistema]] se define únicamente en [[relacion|relación]] con un observador dado (Jumarie, 1980), quien utiliza la [[informacion|información]] recibida para modificar su propia estructura interna (adaptatividad) y cuya capacidad de extraer información aumenta con su grado de [[conocimiento]] previo. Finalmente, «todo universo es ciego a sí mismo, es decir, incapaz de observar sus propias transformaciones», proposición equivalente al teorema de incompletitud de Gödel y vinculada al cierre organizacional.
 

@@ -12,7 +12,7 @@ aliases:
   - representa
 ---
 
-La acción de representar se define como *"un conjunto de signos para la comunicación de las características de alguna entidad o sistema"* (Young, 1974, p. 298) o *"cualquier estructura (patrón, imagen, modelo), ya sea abstracta o concreta, cuyas características pretenden simbolizar o corresponder en algún sentido con las de otra estructura"* (MacKay, 1969, p. 161), siendo el resultado de nuestras formas de observar la realidad y construir modelos de ella (inspirado en Gibson) [^1]. Su [[distincion|distinción]] sistémica se estructura a través de los siguientes ejes:
+La acción de representar se define como *"un conjunto de signos para la comunicación de las características de alguna entidad o sistema"* (Young, 1974, p. 298) o *"cualquier estructura (patrón, imagen, [[modelo]]), ya sea abstracta o concreta, cuyas características pretenden simbolizar o corresponder en algún sentido con las de otra estructura"* (MacKay, 1969, p. 161), siendo el resultado de nuestras formas de observar la realidad y construir modelos de ella (inspirado en Gibson) [^1]. Su [[distincion|distinción]] sistémica se estructura a través de los siguientes ejes:
 
 [^1]: Bertalanffy Center for the Study of Systems Science (2020). Representation. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=REPRESENTATION
 

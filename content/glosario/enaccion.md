@@ -19,7 +19,7 @@ aliases:
 
 En su sentido sintético, el enfoque enactivo se fundamenta en que [^2]:
 - La percepción es acción guiada perceptivamente.
-- Las estructuras cognitivas emergen de los modelos sensorio-motrices recurrentes que permiten que dicha acción sea guiada perceptivamente.
+- Las estructuras cognitivas emergen de los [[modelo|modelos]] sensorio-motrices recurrentes que permiten que dicha acción sea guiada perceptivamente.
 
 [^2]: Varela, F., Thompson, E., & Rosch, E. (1991). The Embodied Mind. Cognitive Science and Human Experience. ISBN: 978-84-7432-419-8
 

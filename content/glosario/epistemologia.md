@@ -13,7 +13,7 @@ aliases:
 ---
 
 Proviene del vocablo griego *episteme*, cuyo significado es *"[[conocimiento]]"* y *logos, "ciencia o estudio"*. De este modo, su nombre etimológico establece que la ciencia epistemológica versará sobre el análisis del conocimiento, especialmente en lo que se refiere al conocimiento científico, aquel que cuenta con un objeto de estudio definido, con métodos y recursos medibles, con estructuras de análisis y de generación de hipótesis [^1].
-Desde la cibernética y sistémica, la epistemología no busca responder "qué es" la realidad (tarea de la [[ontologia|ontología]]), sino **cómo llegamos a conocer** [^2]. Esto incluye las operaciones de:
+Desde la [[cibernetica|cibernética]] y sistémica, la epistemología no busca responder "qué es" la realidad (tarea de la [[ontologia|ontología]]), sino **cómo llegamos a conocer** [^2]. Esto incluye las operaciones de:
 - Levantar distinciones y establecer [[relacion|relaciones]].
 - Crear constructos derivados de la comunicación entre observadores.
 - Considerar al [[observador]] y lo observado como partes del mismo sistema, donde la teoría emerge del proceso de interacción.

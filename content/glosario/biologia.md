@@ -21,4 +21,4 @@ Ciencia de la vida; estudio de los [[organismo|organismos]] y [[sistema|sistemas
 [^3]: Jenkin, S. P. (2011). Diccionario científico 2.650 términos y conceptos de la biología. Biología. Consejo Nacional de la Cultura y las Artes. ISBN: 978-956-345-499-4.
 
 > [!note] Relación con el modelo de Biología Social
-> Vínculo entre la [[sistema|sistémica]], la [[ecologia|ecología]] y la [[biologia-social|biología social]]: [[distincion|distingue]] la organización y los procesos de los sistemas vivos en su [[ambiente|entorno]], conectando el plano del **vivir** (estados y procesos internos) con el dominio del **convivir** ([[acoplamiento]] conductual o relacional) en [[relacion|relación]] con el [[comportamiento]] y la [[conducta]].
+> Vínculo entre la [[sistema|sistémica]], la [[ecologia|ecología]] y la [[biologia-social|biología social]]: [[distincion|distingue]] la [[organizacion|organización]] y los procesos de los sistemas vivos en su [[ambiente|entorno]], conectando el plano del **vivir** (estados y procesos internos) con el dominio del **convivir** ([[acoplamiento]] conductual o relacional) en [[relacion|relación]] con el [[comportamiento]] y la [[conducta]].

@@ -11,7 +11,7 @@ aliases:
   - biología social
 ---
 
-Es un modelo de [[biologia|biología]] teórica que, desde una mirada sistémica comprensiva biológica, [[distincion|distingue]] que el [[organismo|ser vivo]] posee **dos dominios de existencia interdependientes** [^1], vivir y convivir:
+Es un [[modelo]] de [[biologia|biología]] teórica que, desde una mirada sistémica comprensiva biológica, [[distincion|distingue]] que el [[organismo|ser vivo]] posee **dos dominios de existencia interdependientes** [^1], vivir y convivir:
 
 [^1]: Gutiérrez, H. (2009). Biología Social. Editorial Forja. ISBN: 978-956-8323-65-3
 
