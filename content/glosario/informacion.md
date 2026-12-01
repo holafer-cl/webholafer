@@ -24,12 +24,12 @@ Desde esta perspectiva sistémica, se despliega en una doble dimensión [^2]:
 - **Adquisición de conocimiento:** mediante el registro y la observación.
 - **Poder de organización y [[accion|acción]] creadora:** capaz de dar orden, estructura y dirección sobre la [[realizacion|realización]] [[materia|material]].
 
-Dado que la información está vinculada a ciertos cambios, diferencias o dependencias, resulta conveniente referirse a estos y distinguir entre *información almacenada*, *información transportada*, *información transmitida*, *información requerida*, etc. La información pura y sin calificar es una abstracción no justificada.
+Dado que la información está vinculada a ciertos [[cambio|cambios]], diferencias o dependencias, resulta conveniente referirse a estos y distinguir entre *información almacenada*, *información transportada*, *información transmitida*, *información requerida*, etc. La información pura y sin calificar es una abstracción no justificada.
 
   > [!example] Ejemplos
   > - El ADN porta **información genética** en la medida en que organiza o controla el crecimiento ordenado de un [[organismo]] vivo.
   > - Un mensaje porta información en la medida en que transmite algo que no se conocía previamente.
-  > - La respuesta a una pregunta porta información en la medida en que reduce la incertidumbre de quien pregunta.
+  > - La [[respuesta]] a una pregunta porta información en la medida en que reduce la incertidumbre de quien pregunta.
   > - Una línea telefónica porta información solo cuando las señales enviadas se correlacionan con las recibidas.
   
   > [!abstract] Nota técnica: medición y Teoría de la Información

@@ -15,7 +15,7 @@ Es un [[modelo]] de [[biologia|biología]] teórica que, desde una mirada sisté
 
 [^1]: Gutiérrez, H. (2009). Biología Social. Editorial Forja. ISBN: 978-956-8323-65-3
 
-1. **Vivir:** que define el cambio de estados internos (fisiológicos), [[medio-interno|medio interno]].
+1. **Vivir:** que define el [[cambio]] de estados internos (fisiológicos), [[medio-interno|medio interno]].
 2. **Convivir**: que define el [[acoplamiento]] con el [[ambiente|entorno]] ([[conducta|conductuales]] o [[relacion|relacionales]]).
 
 Entonces, `Biología` por dar cuenta del **vivir** en tanto seres vivos particulares y únicos, y `Social` por dar cuenta del **convivir** en tanto se conserva la interacción y acoplamiento estructural con el entorno, que incluye a otros seres vivos. Dando origen, por ejemplo, al lenguaje simbólico en humanos [^2]. En consecuencia, se sostiene que: **Somos individualmente sociales y socialmente individuales**, siendo lo individual y lo colectivo únicamente separables por la distinción del lenguaje de un [[observador]].

@@ -11,6 +11,7 @@ aliases:
   - distingue
   - distinciones
   - distinguida
+  - distinguido
 ---
 
 Es la operación fundamental en la teoría de [[sistema|sistemas]] y la [[cibernetica|cibernética]]: **el acto mediante el cual un [[observador]] traza un límite que escinde el mundo en dos partes** (un «esto» y un «aquello», o un sistema y su [[ambiente|entorno]]) (Goguen & Varela, 1967; Spencer-Brown, 1969) [^1]. Formalmente, se define como una relación entre fenómenos que se conserva de manera biyectiva incluso si los fenómenos mismos cambian durante el proceso. Desde una perspectiva sistémica, epistemológica y social, se estructura a través de los siguientes ejes:

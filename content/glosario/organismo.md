@@ -27,4 +27,4 @@ Cualquier ser viviente; planta, animal, hongo, protista o procariote; orgánico 
 [^3]: Bertalanffy Center for the Study of Systems Science (2020). Coupling (Structural). In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=ORGANISM
 
 > [!note] Relación con el modelo de Biología Social
-> Vínculo entre la [[ecologia|ecología]] y la [[biologia-social|biología social]]: [[distincion|distingue]] la unidad viva en la que se articulan el **vivir** (cambios de estados internos fisiológicos) y el **convivir** ([[acoplamiento]] conductual o relacional con el [[ambiente|entorno]]), en [[relacion|relación]] con el [[comportamiento]] y la [[conducta]].
+> Vínculo entre la [[ecologia|ecología]] y la [[biologia-social|biología social]]: [[distincion|distingue]] la unidad viva en la que se articulan el **vivir** ([[cambio|cambios]] de estados internos fisiológicos) y el **convivir** ([[acoplamiento]] conductual o relacional con el [[ambiente|entorno]]), en [[relacion|relación]] con el [[comportamiento]] y la [[conducta]].

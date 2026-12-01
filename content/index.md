@@ -1,6 +1,6 @@
 ---
 title: Home
-date: 2026-11-30
+date: 2026-12-01
 date_creacion: 2026-10-20T22:01:34
 author: Fer Díaz-González
 type: index
