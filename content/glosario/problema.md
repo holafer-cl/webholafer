@@ -93,4 +93,4 @@ flowchart TD
 > 3. Para que un agente considere una situación como problemática, debe ser **consciente** de la situación; sin embargo, la consciencia de la situación no es necesaria para que un agente **tenga** un problema o para que una situación **sea** un problema para un agente.
 > 4. Los **contextos** no tienen por qué ser parte del problema: el contexto de un problema específico no tiene por qué ser también parte de un problema más general.
 > 5. La **eliminación completa de la discrepancia** entre una situación y una meta **elimina el problema**, mientras que el **problema continúa existiendo** cuando recibe una **solución parcial**.
-> 6. Para que algo sea **un problema, no tiene por qué ser solucionable,** y el agente no tiene que aceptar que se deba hacer algo al respecto, ni debe utilizar el lenguaje de lo mejorable/solucionable.
+> 6. Para que algo sea **un problema, no tiene por qué ser solucionable,** y el agente no tiene que aceptar que se deba [[accion|hacer]] algo al respecto, ni debe utilizar el lenguaje de lo mejorable/solucionable.

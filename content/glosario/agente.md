@@ -16,7 +16,7 @@ Se define fundamentalmente como **un elemento activo en un [[sistema]] o [[red]]
 [^1]: Bertalanffy Center for the Study of Systems Science (2020). Agent. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=AGENT
 
 - **Jerarquía y tipología de agentes (Erceau & Ferber, 1991):** En los sistemas multiagente activos se distinguen distintos niveles jerárquicos:
-	- *Agentes reactivos:* Situados en los niveles inferiores, disponen únicamente de un protocolo y lenguaje de comunicación reducidos y sus habilidades dependen solo de una regla de estímulo/acción; esta clase incluye diversos subniveles según su capacidad de formación de grupos y de producir un comportamiento global.
+	- *Agentes reactivos:* Situados en los niveles inferiores, disponen únicamente de un protocolo y lenguaje de comunicación reducidos y sus habilidades dependen solo de una regla de estímulo/[[accion|acción]]; esta clase incluye diversos subniveles según su capacidad de formación de grupos y de producir un comportamiento global.
 	- *Agentes comunicadores:* Poseen un protocolo de comunicación completo, pero cuyos [[componente|componentes]] conversacionales y comportamentales son interdependientes.
 	- *Agentes racionales:* Poseen habilidades precisas, creencias y una representación parcial de su entorno, especialmente de los demás agentes dentro del sistema.
 	- *Agentes intencionales:* En el nivel más alto, poseen metas explícitas, planes específicos que les permiten cumplirlas, así como la posibilidad de comprometerse con tareas específicas que están obligados a llevar a cabo, o de contratar a otros agentes para ejecutar ciertas acciones.

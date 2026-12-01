@@ -10,7 +10,7 @@ aliases:
   - comportamientos
 ---
 
-Cualquier acción o respuesta observable de un [[organismo]]; respuesta de un organismo, grupo o especie a los factores [[ambiente|ambientales]] [^1].
+Cualquier [[accion|acción]] o respuesta observable de un [[organismo]]; respuesta de un organismo, grupo o especie a los factores [[ambiente|ambientales]] [^1].
 
 [^1]: Lincoln, R. J., Boxshall, G. A., & Clark, P. F. (2009). Diccionario de Ecologia, Evolucion y Taxonomia. Comportamiento. 2nd ed.; E. C. T. Isoard & A. C. Dominguez Reyes, Trans. Fondo de Cultura Economica. ISBN: 978-607-16-0041-7
 
@@ -24,7 +24,7 @@ Cualquier acción o respuesta observable de un [[organismo]]; respuesta de un or
 	  3. **Comportamiento temporal:** conjunto de relaciones locales dentro de una sección distinta de una actividad particular.
 
 > [!example] Ejemplos de comportamiento invariante
-> «El comportamiento de una máquina de vapor es un ciclo recurrente de inyección de vapor y movimientos de pistón que permanece invariante. El comportamiento de un gato está compuesto por desempeños como comer y dormir y, una vez más, es una forma invariante seleccionada de la multitud de cosas que un gato posiblemente podría hacer» (Pask, 1961).
+> «El comportamiento de una máquina de vapor es un ciclo recurrente de inyección de vapor y movimientos de pistón que permanece invariante. El comportamiento de un gato está compuesto por desempeños como comer y dormir y, una vez más, es una forma invariante seleccionada de la multitud de cosas que un gato posiblemente podría [[accion|hacer]]» (Pask, 1961).
 
 [^2]: Krippendorff, K. (1986). A dictionary of cybernetics. Behavior. The American Society for Cybernetics. https://asc-cybernetics.org/publications/Krippendorff/A_Dictionary_of_Cybernetics.pdf
 

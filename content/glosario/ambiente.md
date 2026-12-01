@@ -1,9 +1,10 @@
 ---
 title: Ambiente
-date: 2026-11-25T23:17:56
+date: 2026-11-30
+date_creacion: 2026-11-25T23:17:56
 author: Fer Díaz-González
 type: glosario
-version: 1.0.0
+version: 1.1.0
 tags:
   - ecología
 aliases:
@@ -30,12 +31,20 @@ Complejo de condiciones bióticas, climáticas, edáficas y de otro tipo que con
     3. **Perturbado, reactivo (*Disturbed, reactive*):** Dinámico en lugar de estático; entorno agrupado en el que existe más de un sistema del mismo tipo cuyos objetos son los mismos o relevantes para los demás, compitiendo por mejorar sus propias posibilidades y obstaculizándose mutuamente, lo que lleva a descentralizar el control operativo o acordar términos de estabilidad.
     4. **Campos turbulentos (*Turbulent fields*):** Dinámico en un segundo sentido, donde las propiedades dinámicas surgen no solo de la interacción entre sistemas componentes identificables, sino del campo mismo debido a la complejidad y carácter múltiple de las interconexiones causales; en este nivel el concepto de eficiencia es sustituido por los de supervivencia y efectividad.
 
-- **En análisis de sistemas y modelamiento (Findeisen et al., 1978) [^4]:** Utilizado con mayor frecuencia como sinónimo de **estado de la naturaleza** (*state of nature*), concepto empleado en modelamiento que abarca todos los factores o fuerzas externas que están más allá de la influencia del tomador de decisiones, pero que sin embargo afectan las consecuencias de su acción. Ocasionalmente se usa como sinónimo de **estado del mundo** (*state of the world*), con la diferencia de que este último puede incluir tanto las consecuencias de un curso de acción como los factores externos, mientras que el estado de la naturaleza comprende únicamente los factores externos.
+- **En análisis de sistemas y modelamiento (Findeisen et al., 1978) [^4]:** Utilizado con mayor frecuencia como sinónimo de **estado de la naturaleza** (*state of nature*), concepto empleado en modelamiento que abarca todos los factores o fuerzas externas que están más allá de la influencia del tomador de decisiones, pero que sin embargo afectan las consecuencias de su [[accion|acción]]. Ocasionalmente se usa como sinónimo de **estado del mundo** (*state of the world*), con la diferencia de que este último puede incluir tanto las consecuencias de un curso de acción como los factores externos, mientras que el estado de la naturaleza comprende únicamente los factores externos.
+
+- **Derivaciones y extensiones particulares:**
+	- En ecología (Lincoln et al., 2009) [^1]:
+	  - **Medio ambiente abiótico:** Componente no vivo de un ecosistema; factores físicos y químicos del medio ambiente.
+	  - **Medio ambiente biótico:** El ambiente biológico que comprende todos los organismos que afectan la vida de un individuo, población o especie.
+	- En ecosistemas humanizados (Jenkin, 2011) [^5]:
+	  - **Medio ambiente humano:** En los ecosistemas humanizados, los procesos y fenómenos del entorno cultural implican la integración de características sociales, económicas, políticas, religiosas, tecnológicas y artísticas junto a las físicas, químicas y biológicas que condicionan y definen las cualidades del entorno natural.
 
 [^1]: Lincoln, R. J., Boxshall, G. A., & Clark, P. F. (2009). Diccionario de Ecologia, Evolucion y Taxonomia. Ambiente. 2nd ed.; E. C. T. Isoard & A. C. Dominguez Reyes, Trans. Fondo de Cultura Economica. ISBN: 978-607-16-0041-7
 [^2]: Krippendorff, K. (1986). A dictionary of cybernetics. Environment. The American Society for Cybernetics. https://asc-cybernetics.org/publications/Krippendorff/A_Dictionary_of_Cybernetics.pdf
 [^3]: Bertalanffy Center for the Study of Systems Science (2020). Environment / Environment (Types of). In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=ENVIRONMENT
 [^4]: Findeisen, W., Yastrebov, A.P., Lande, A., Lindsay, J., Quade, E.S., & Pearson, M.M.L. (1978). A Sample Glossary of Systems Analysis. Environment. IIASA Working Paper. IIASA, Laxenburg, Austria: WP-78-012. https://pure.iiasa.ac.at/id/eprint/891/1/WP-78-012.pdf
+[^5]: Jenkin, S. P. (2011). Diccionario científico 2.650 términos y conceptos de la biología. Medio ambiente. Consejo Nacional de la Cultura y las Artes. ISBN: 978-956-345-499-4
 
 > [!note] Relación con el modelo de Sistema
-> Vínculo entre la [[sistema|sistémica]] y la [[ecologia|ecología]]: [[distincion|distingue]] la existencia física-biológica y el conjunto de variables externas que un [[observador]] [[representacion|representa]], definiendo el dominio de existencia externo con el que se [[realizacion|realiza]] el [[acoplamiento]] estructural y donde se distingue el [[comportamiento]].
+> Vínculo entre la [[sistema|sistémica]] y la [[ecologia|ecología]]: [[distincion|distingue]] la existencia física-biológica y el conjunto de variables externas que un [[observador]] [[representacion|representa]], definiendo el dominio de existencia externo con el que se [[realizacion|realiza]] el [[acoplamiento]] estructural y donde se distingue el [[comportamiento]] y ocurre el **convivir**.

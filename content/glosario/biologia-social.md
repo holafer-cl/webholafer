@@ -1,10 +1,10 @@
 ---
 title: Biología Social
-date: 2026-11-21
+date: 2026-11-30
 date_crecion: 2026-11-08T23:46:48
 author: Fer Díaz-González
 type: glosario
-version: 1.3.2
+version: 1.4.2
 tags:
   - biología
 aliases:
@@ -15,7 +15,7 @@ Es un [[modelo]] de [[biologia|biología]] teórica que, desde una mirada sisté
 
 [^1]: Gutiérrez, H. (2009). Biología Social. Editorial Forja. ISBN: 978-956-8323-65-3
 
-1. **Vivir:** que define el cambio de estados internos (fisiológicos).
+1. **Vivir:** que define el cambio de estados internos (fisiológicos), [[medio-interno|medio interno]].
 2. **Convivir**: que define el [[acoplamiento]] con el [[ambiente|entorno]] ([[conducta|conductuales]] o [[relacion|relacionales]]).
 
 Entonces, `Biología` por dar cuenta del **vivir** en tanto seres vivos particulares y únicos, y `Social` por dar cuenta del **convivir** en tanto se conserva la interacción y acoplamiento estructural con el entorno, que incluye a otros seres vivos. Dando origen, por ejemplo, al lenguaje simbólico en humanos [^2]. En consecuencia, se sostiene que: **Somos individualmente sociales y socialmente individuales**, siendo lo individual y lo colectivo únicamente separables por la distinción del lenguaje de un [[observador]].
@@ -41,7 +41,7 @@ La relación interdependiente entre ambos dominios constituye la [[cognicion|cog
 >
 > El **zombie teórico** aquí, en la práctica de estos modelos, es asumir que las restricciones materiales de la naturaleza no existen y que todos los lenguajes pueden dar las mismas certezas sobre la realidad. Por ejemplo, desconociendo el lenguaje matemático en todas sus aplicaciones al diario vivir y convivir.
 > 
-> **Reconocer las limitaciones congnitivas de los seres vivos no es causa para rechazar una realización material (ontológico) independiente del observador**. Efectivamente, la distinción de la realidad (sistema) es una acción del observador, pero dicha distinción se representa en una existencia material que posee restricciones en sus [[relacion|relaciones]]. Por ejemplo: las fuerzas del átomo, la cadena transportadora de electrones de la mitocondria, o el acto físico de escribir esto mismo en un papel.
+> **Reconocer las limitaciones congnitivas de los seres vivos no es causa para rechazar una realización material (ontológico) independiente del observador**. Efectivamente, la distinción de la realidad (sistema) es una [[accion|acción]] del observador, pero dicha distinción se representa en una existencia material que posee restricciones en sus [[relacion|relaciones]]. Por ejemplo: las fuerzas del átomo, la cadena transportadora de electrones de la mitocondria, o el acto físico de escribir esto mismo en un papel.
 > 
 > Ahora, **sin observador**, el sistema es un [[flujo]] de energía cuantizado que emerge como concentraciones locales de [[materia]] e [[informacion|información]], en distintos niveles de [[acoplamiento]] estructural en el espacio-tiempo; es un dominio que está y es parte del sistema (realidad). Si el observador no fuera parte de un dominio material independiente que lo sostiene y lo restringe, ni siquiera podría hacer la distinción de `realidad` para empezar. Ignorar esa base es un error grave.
 > > [!example] Ejemplos aplicados a la vida humana de este zombie teórico:
