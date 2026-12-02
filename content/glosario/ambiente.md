@@ -47,4 +47,4 @@ Complejo de condiciones bióticas, climáticas, edáficas y de otro tipo que con
 [^5]: Jenkin, S. P. (2011). Diccionario científico 2.650 términos y conceptos de la biología. Medio ambiente. Consejo Nacional de la Cultura y las Artes. ISBN: 978-956-345-499-4
 
 > [!note] Relación con el modelo de Sistema
-> Vínculo entre la [[sistema|sistémica]] y la [[ecologia|ecología]]: [[distincion|distingue]] la existencia física-biológica y el conjunto de variables externas que un [[observador]] [[representacion|representa]], definiendo el dominio de existencia externo con el que se [[realizacion|realiza]] el [[acoplamiento]] estructural y donde se distingue el [[comportamiento]] y ocurre el **convivir**.
+> Vínculo entre la [[sistema|sistémica]] y la [[ecologia|ecología]]: [[distincion|distingue]] la existencia física-biológica y el conjunto de variables externas que un [[observador]] [[representacion|representa]], definiendo el dominio de existencia externo con el que se [[realizacion|realiza]] el [[acoplamiento]] [[estructura|estructural]] y donde se distingue el [[comportamiento]] y ocurre el **convivir**.

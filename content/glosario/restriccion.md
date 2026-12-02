@@ -20,7 +20,7 @@ Se define formalmente como la diferencia entre un conjunto y un subconjunto que 
 > [!example] El ejemplo paradigmático de Ashby (1958)
 > Para ilustrar el concepto, Ashby utilizaba el [[modelo]] abstracto de un panel de control con tres luces independientes, cada una con dos estados (encendida o apagada), lo que arroja $2^3 = 8$ combinaciones lógicamente posibles en el papel. Sin embargo, al operar el sistema real, el número de estados se reduce (por ejemplo, a 4): ciertas combinaciones están prohibidas por diseño (como el rojo y el verde encendidos simultáneamente), mientras que otras se reservan como códigos válidos. La restricción es precisamente esa regla operativa que excluye el resto del espacio lógico
 
-Desde la teoría de sistemas y la [[cibernetica|cibernética]], se estructura a través de los siguientes ejes:
+Desde la teoría de sistemas y la [[cibernetica|cibernética]], se [[estructura]] a través de los siguientes ejes:
 
 - **Reducción de variedad y el complemento de la relación (Krippendorff, 1986; Ashby, 1958):** Para un [[observador]], las restricciones se hacen evidentes cuando descubre que un **[[sistema]]** puede asumir menos estados de los que son lógicamente posibles o hipotetizados por él. Mientras la relación abarca las coocurrencias admitidas, la restricción contiene todos los estados excluidos. La [[informacion|información]] misma es una medida de la restricción impuesta por una condición o mensaje [^1].
 

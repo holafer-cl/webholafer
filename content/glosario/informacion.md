@@ -15,14 +15,14 @@ Literalmente, «aquello que se forma dentro». Pero de manera más adecuada: el 
 
 [^1]: Krippendorff, K. (1986). A dictionary of cybernetics. Information. The American Society for Cybernetics. https://asc-cybernetics.org/publications/Krippendorff/A_Dictionary_of_Cybernetics.pdf
 
-Para un sistema, la información es el concepto unificador fundamental que equivale, para las estructuras organizadas, a lo que la energía representa para la física clásica: la capacidad de ejercer trabajo organizacional y control guiado hacia un propósito [^2]. Asimismo, los datos brutos no constituyen información por sí mismos, sino que requieren ser integrados dentro de un marco de referencia explícito y una [[red]] de elementos interactivos que fluyen en el espacio-tiempo para adquirir significado, transformar el [[conocimiento]] y reducir la incertidumbre del [[observador]].
+Para un sistema, la información es el concepto unificador fundamental que equivale, para las [[estructura|estructuras]] organizadas, a lo que la energía representa para la física clásica: la capacidad de ejercer trabajo organizacional y control guiado hacia un propósito [^2]. Asimismo, los datos brutos no constituyen información por sí mismos, sino que requieren ser integrados dentro de un marco de referencia explícito y una [[red]] de elementos interactivos que fluyen en el espacio-tiempo para adquirir significado, transformar el [[conocimiento]] y reducir la incertidumbre del [[observador]].
 
 [^2]: Bertalanffy Center for the Study of Systems Science (2020). Information. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=INFORMATION
 
 Desde esta perspectiva sistémica, se despliega en una doble dimensión [^2]: 
 
 - **Adquisición de conocimiento:** mediante el registro y la observación.
-- **Poder de organización y [[accion|acción]] creadora:** capaz de dar orden, estructura y dirección sobre la [[realizacion|realización]] [[materia|material]].
+- **Poder de organización y [[accion|acción]] creadora:** capaz de dar orden, [[estructura]] y dirección sobre la [[realizacion|realización]] [[materia|material]].
 
 Dado que la información está vinculada a ciertos [[cambio|cambios]], diferencias o dependencias, resulta conveniente referirse a estos y distinguir entre *información almacenada*, *información transportada*, *información transmitida*, *información requerida*, etc. La información pura y sin calificar es una abstracción no justificada.
 

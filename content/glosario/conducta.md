@@ -9,6 +9,7 @@ tags:
 aliases:
   - conductas
   - conductuales
+  - conductual
 ---
 
 [[comportamiento|Comportamientos]]. Acciones o formas particulares del comportamiento humano y animal frente a un [[estimulo|estímulo]] o situación determinados. Maneras o formas con las que los hombres \[humanos\] gobiernan sus vidas y dirigen sus acciones. Comportamientos de los individuos en [[relacion|relación]] con su medio social, moral y jurídico [^1].

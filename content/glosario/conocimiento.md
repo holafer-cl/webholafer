@@ -10,7 +10,7 @@ aliases:
   - conocimientos
 ---
 
-Se define fundamentalmente como el **resultado de la [[cognicion|cognición]] y el aprendizaje probado en la práctica**, concebido no como una sustancia acumulable o una mercancía estática que se transfiere, sino como un **proceso dinámico** y una [[relacion|relación]] recursiva entre el [[observador]] y su [[ambiente|entorno]] (UNESCO–UNEP, 1983; von Foerster, 1974; Pask en Gregory, 1993) [^1]. Desde una perspectiva sistémica, antropológica y [[bioetica|bioética]], se estructura a través de los siguientes ejes:
+Se define fundamentalmente como el **resultado de la [[cognicion|cognición]] y el aprendizaje probado en la práctica**, concebido no como una sustancia acumulable o una mercancía estática que se transfiere, sino como un **proceso dinámico** y una [[relacion|relación]] recursiva entre el [[observador]] y su [[ambiente|entorno]] (UNESCO–UNEP, 1983; von Foerster, 1974; Pask en Gregory, 1993) [^1]. Desde una perspectiva sistémica, antropológica y [[bioetica|bioética]], se [[organizacion|organiza]] través de los siguientes ejes:
 
 [^1]: Bertalanffy Center for the Study of Systems Science (2020). Knowledge. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=KNOWLEDGE
 
@@ -23,5 +23,5 @@ Se define fundamentalmente como el **resultado de la [[cognicion|cognición]] y 
 [^2]: Stepke, F. L. (2000). Bioética y antropología medica. Publicaciones Tecnicas Mediterraneo. ISBN: 956-220-175-9
 
 > [!note] Relación entre conocimiento y sistema
-> El conocimiento no es una propiedad estática del sujeto ni del objeto, sino un proceso [[enaccion|enactivo]] (emergente y dinámico) dentro de la [[red]] de relaciones del **[[sistema]]**: es el [[flujo]] de acoplamiento estructural mediante el cual un observador-[[agente]] [[distincion|distingue]] en función de su [[organizacion|organización]] interna y su interés.
+> El conocimiento no es una propiedad estática del sujeto ni del objeto, sino un proceso [[enaccion|enactivo]] (emergente y dinámico) dentro de la [[red]] de relaciones del **[[sistema]]**: es el [[flujo]] de acoplamiento [[estructura|estructural]] mediante el cual un observador-[[agente]] [[distincion|distingue]] en función de su [[organizacion|organización]] interna y su interés.
 

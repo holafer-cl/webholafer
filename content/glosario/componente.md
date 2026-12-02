@@ -10,7 +10,7 @@ aliases:
   - componentes
 ---
 
-Se define como «una unidad de un [[sistema]] que, en combinación con otras unidades, funciona para combinar, separar o comparar entradas (inputs) para producir salidas (outputs)» (Berrien, 1968, p. 32), o bien como «una parte integral de un sistema, seleccionada sobre la base de su potencial para llevar a cabo las funciones requeridas para el logro de la meta del sistema» (Banathy, 1973, p. 85) [^1]. Su [[distincion|distinción]] sistémica se estructura a través de los siguientes ejes críticos:
+Se define como «una unidad de un [[sistema]] que, en combinación con otras unidades, funciona para combinar, separar o comparar entradas (inputs) para producir salidas (outputs)» (Berrien, 1968, p. 32), o bien como «una parte integral de un sistema, seleccionada sobre la base de su potencial para llevar a cabo las funciones requeridas para el logro de la meta del sistema» (Banathy, 1973, p. 85) [^1]. Su [[distincion|distinción]] sistémica se [[estructura]] a través de los siguientes ejes críticos:
 
 [^1]: Bertalanffy Center for the Study of Systems Science (2020). Component. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=COMPONENT
 
