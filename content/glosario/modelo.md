@@ -1,6 +1,7 @@
 ---
 title: Modelo
-date: 2026-11-29T12:17:50
+date: 2026-12-07
+date_creación: 2026-11-29T12:17:50
 author: Fer Díaz-González
 type: glosario
 version: 1.0.0
@@ -29,4 +30,4 @@ aliases:
 [^5]: Bertalanffy Center for the Study of Systems Science (2020). Model. En C. François (Ed.), *International Encyclopedia of Systems and Cybernetics*. http://systemspedia.bcsss.org/?title=MODEL
 
 > [!note] Relación con el modelo de Sistema
-> Vínculo entre [[modelo|modelo]] y [[sistema|sistema]]: en la [[distincion|distinción]] del [[observador]] sobre un hipervolumen físico-energético, el modelo se sitúa en el dominio **[[epistemologia|epistemológico]]** (como [[representacion|representación]] [[materia|material]] o constructo que organiza la experiencia, dependiente del observador) y articula el dominio **[[metodologia|metodológico]]** mediante la **[[enaccion|enacción]] procedimental** (interdependiente), sin confundirse con el dominio **[[ontologia|ontológico]]** de la [[realizacion|realización]] material independiente del observador.
+> Vínculo entre [[modelo|modelo]] y [[sistema|sistema]]: en la [[distincion|distinción]] del [[observador]] sobre un [[flujo]] físico-energético, el modelo se sitúa en el dominio **[[epistemologia|epistemológico]]** (como [[representacion|representación]] [[materia|material]] o constructo que organiza la experiencia, dependiente del observador) y articula el dominio **[[metodologia|metodológico]]** mediante la **[[enaccion|enacción]] procedimental** (interdependiente), sin confundirse con el dominio **[[ontologia|ontológico]]** de la [[realizacion|realización]] material independiente del observador.

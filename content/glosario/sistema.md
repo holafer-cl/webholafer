@@ -1,10 +1,10 @@
 ---
 title: Sistema
-date: 2026-11-18
+date: 2026-12-07
 date_creacion: 2026-11-03T18:57:04
 author: Fer Díaz-González
 type: glosario
-version: 2.3.1
+version: 2.4.1
 tags:
   - cibernética
 aliases:
@@ -27,7 +27,7 @@ A diferencia de la Teoría General de Sistemas clásica, en [[cibernetica|cibern
 **Figura 1. Desplazamiento figura/fondo: de los objetos a las relaciones.** **a**) Desde los objetos hacia las relaciones: En la visión mecanicista, el mundo es una colección de objetos. Los objetos interactúan entre sí y, por ende, existen relaciones entre ellos. Pero las relaciones (líneas punteadas) son secundarias. **b**) Desde las relaciones hacia los objetos: En la visión sistémica, nos damos cuenta de que los objetos mismos son [[red|redes]] de relaciones, inmersas en redes más grandes. Para el pensador sistémico, las relaciones son primarias. Las fronteras (líneas punteadas) de los patrones discernibles —los llamados «objetos»— son secundarias.
 
 > [!check] Propuesta teórica: definición de Sistema
-> Es la unidad de [[relacion|relaciones]], [[restriccion|restricciones]] y [[componente|componentes]] [[distincion|distinguida]] por un [[observador]] sobre un hipervolumen físico-energético en el espacio-tiempo. Sin la [[distincion|distinción]] del observador, existe un [[flujo]] de energía que emerge como concentraciones locales de [[materia]] e [[informacion|información]], en distintos niveles de [[acoplamiento]] estructural.
+> > Es la unidad de [[relacion|relaciones]], [[restriccion|restricciones]] y [[componente|componentes]] [[distincion|distinguida]] por un [[observador]] sobre un [[flujo]] físico-energético en el [[espacio-tiempo]]. Sin la [[distincion|distinción]] del observador, existe solo el [[flujo]] de energía que emerge como concentraciones locales de [[materia]].
 > Para el observador, y en base al **monismo físico-energético**, el sistema se distingue en tres dominios fundamentales de existencia (**Fig.2**):
 > - **[[ontologia|Ontológico]]**: que define la [[realizacion|realización]] material del sistema (independiente del observador).
 > - **[[epistemologia|Epistemológico]]**: que define la [[representacion|representación]] material del sistema (dependiente del observador).

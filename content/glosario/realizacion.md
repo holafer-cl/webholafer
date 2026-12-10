@@ -23,4 +23,4 @@ A su vez, esta noción de producción se comprende estrictamente como *"cualquie
 > Para un [[sistema]], la realización es la producción [[materia|material]] del dominio de existencia **[[ontologia|ontológico]] (independiente del [[observador]])**.
 > 
 > - **Operación:** Emergen procesos de síntesis, transformación y estructuración en un espacio de componentes interactivos, generando [[flujo|flujos]] materiales capaces de interactuar causalmente.
-> - **Base:** No es una mera emisión de señales o símbolos, sino el sustrato físico-energético en el espacio-tiempo desde donde emerge la producción material de los sistemas, en base al **monismo físico-energético**.
+> - **Base:** No es una mera emisión de señales o símbolos, sino el sustrato físico-energético en el [[espacio-tiempo]] desde donde emerge la producción material de los sistemas, en base al **monismo físico-energético**.

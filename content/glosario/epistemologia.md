@@ -26,4 +26,4 @@ Desde la [[cibernetica|cibernética]] y sistémica, la epistemología no busca r
 > Para un [[sistema]], el dominio fundamental de existencia epistemológico define la **[[representacion|representación]] [[materia|material]] del sistema (dependiente del observador)**.
 > 
 > - **Operación:** Delimita la [[estructura]] observada y la [[distincion|distinción]] del observador.
-> - **Base:** Es la representación material [[cognicion|cognitiva]] en el espacio-tiempo, no un "ente ideal" o "flotante", en base al **monismo físico-energético**.
+> - **Base:** Es la representación material [[cognicion|cognitiva]] en el [[espacio-tiempo]], no un "ente ideal" o "flotante", en base al **monismo físico-energético**.

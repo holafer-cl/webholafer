@@ -12,7 +12,7 @@ aliases:
 
 Límite común. Es el área o lugar en el que se encuentran e interactúan dos dispositivos o [[sistema|sistemas]] [^1]. 
 
-[^1]: Diccionario de matemáticas (1982). Acoplamiento. Grupo Editorial Norma. ISBN: 958-04-0495-X
+[^1]: Daintith, J. (1982). Diccionario de matemáticas. Acoplamiento. Grupo Editorial Norma. ISBN: 958-04-0495-X
 
 - **Acoplamiento estructural (*Structural coupling*) (François / BCSSS, 2020) [^2]:** Interacciones recurrentes y típicas entre un sistema biológico y su [[ambiente|entorno]].
   - **Distinción entre causalidad lineal y [[organizacion|organización]] no lineal (Capra, 1997; Bateson):** Mientras una piedra reacciona a un impacto según una cadena lineal de causa y efecto calculable por las leyes de la mecánica newtoniana, un [[organismo]] vivo (como un perro) responde con [[cambio|cambios]] estructurales según su propia naturaleza y patrón de organización no lineal, generando un [[comportamiento]] impredecible.

@@ -10,7 +10,7 @@ aliases:
   - material
 ---
 
-*(y su condición adjetiva, **material**)* - Todo elemento perteneciente o relativo a la **materia** [^1]. Para un [[sistema]], la materia constituye todo lo que pueda percibirse que ocupa un espacio durante un tiempo determinado. Es decir, la materialización o concentración local de energía e [[informacion|información]] acoplada en el espacio-tiempo [^2]. Sin embargo, la llamada «materia» podría ser una interpretación perceptiva y conceptual fragmentada de una realidad integrada cuya verdadera naturaleza sigue siendo esquiva.
+*(y su condición adjetiva, **material**)* - Todo elemento perteneciente o relativo a la **materia** [^1]. Para un [[sistema]], la materia constituye todo lo que pueda percibirse que ocupa un espacio durante un tiempo determinado. Es decir, la materialización o concentración local de energía e [[informacion|información]] acoplada en el [[espacio-tiempo]] [^2]. Sin embargo, la llamada «materia» podría ser una interpretación perceptiva y conceptual fragmentada de una realidad integrada cuya verdadera naturaleza sigue siendo esquiva.
 
 [^1]: Real Academia Española: Diccionario de la lengua española, 24.ª ed., [versión 24 en línea]. https://dle.rae.es/material [09-11-2026].
 
