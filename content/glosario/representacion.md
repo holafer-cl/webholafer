@@ -26,4 +26,4 @@ La [[accion|acción]] de representar se define como *"un conjunto de signos para
 > Para un [[sistema]], la representación es el modelamiento [[materia|material]] del dominio de existencia **[[epistemologia|epistemológico]] (dependiente del [[observador]])**.
 > 
 > - **Operación:** Codifica, mapea y otorga significado a las [[relacion|relaciones]], [[restriccion|restricciones]] y [[componente|componentes]] del sistema desde la perspectiva *ad hoc* del observador.
-> - **Base:** No es un ente ideal aislado, sino un proceso físico-energético de estructuración de información (MacKay/Gibson) que se valida y corrige mediante el [[acoplamiento]] estructural (Bonsack/[[metodologia|Metodología]]), en base al **monismo físico-energético**.
+> - **Base:** No es un ente ideal aislado, sino un proceso físico-energético de estructuración de información (MacKay/Gibson) que se valida y corrige mediante el [[acoplamiento]] estructural (Bonsack/[[metodologia|Metodología]]), en base al **[[monismo|monismo natural]]**.

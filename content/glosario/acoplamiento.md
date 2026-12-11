@@ -8,6 +8,7 @@ tags:
   - ciencia
 aliases:
   - acoplamientos
+  - acoplada
 ---
 
 Límite común. Es el área o lugar en el que se encuentran e interactúan dos dispositivos o [[sistema|sistemas]] [^1]. 

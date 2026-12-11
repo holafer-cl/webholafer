@@ -27,8 +27,9 @@ A diferencia de la Teoría General de Sistemas clásica, en [[cibernetica|cibern
 **Figura 1. Desplazamiento figura/fondo: de los objetos a las relaciones.** **a**) Desde los objetos hacia las relaciones: En la visión mecanicista, el mundo es una colección de objetos. Los objetos interactúan entre sí y, por ende, existen relaciones entre ellos. Pero las relaciones (líneas punteadas) son secundarias. **b**) Desde las relaciones hacia los objetos: En la visión sistémica, nos damos cuenta de que los objetos mismos son [[red|redes]] de relaciones, inmersas en redes más grandes. Para el pensador sistémico, las relaciones son primarias. Las fronteras (líneas punteadas) de los patrones discernibles —los llamados «objetos»— son secundarias.
 
 > [!check] Propuesta teórica: definición de Sistema
-> > Es la unidad de [[relacion|relaciones]], [[restriccion|restricciones]] y [[componente|componentes]] [[distincion|distinguida]] por un [[observador]] sobre un [[flujo]] físico-energético en el [[espacio-tiempo]]. Sin la [[distincion|distinción]] del observador, existe solo el [[flujo]] de energía que emerge como concentraciones locales de [[materia]].
-> Para el observador, y en base al **monismo físico-energético**, el sistema se distingue en tres dominios fundamentales de existencia (**Fig.2**):
+> > Es la unidad de [[relacion|relaciones]], [[restriccion|restricciones]] y [[componente|componentes]] [[distincion|distinguida]] por un [[observador]] sobre un [[flujo]] de [[energia|energía]] en el [[espacio-tiempo]]. Sin la [[distincion|distinción]] del observador, existe solo el flujo de energía que emerge como concentraciones locales de [[materia]].
+> 
+> Para el observador, y en base al **[[monismo|monismo natural]]**, el sistema se distingue en tres dominios fundamentales de existencia (**Fig.2**):
 > - **[[ontologia|Ontológico]]**: que define la [[realizacion|realización]] material del sistema (independiente del observador).
 > - **[[epistemologia|Epistemológico]]**: que define la [[representacion|representación]] material del sistema (dependiente del observador).
 > - **[[metodologia|Metodológico]]**: que define la [[enaccion|enacción]] procedimental del sistema (interdependiente).

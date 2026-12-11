@@ -39,5 +39,5 @@ Por último, este modelo enactivo se mantiene a distancia de la actitud objetivi
 > Para un [[sistema]], la enacción es la acción corporizada que hace emerger el dominio de existencia **[[metodologia|metodológico]] (interdependiente entre el [[observador]] y la base [[materia|material]])**.
 > 
 > - **Operación:** Despliega una percepción como acción guiada perceptivamente, a partir de modelos sensorio-motrices recurrentes que configuran un mundo compartido de significación.
-> - **Base:** No responde a un fundamento último ni a un diseño óptimo prefijado, sino a una historia viable de acoplamiento estructural bajo una lógica proscriptiva (mantener la integridad del sistema/linaje) en el marco evolutivo de la **deriva natural** y el **monismo físico-energético**.
+> - **Base:** No responde a un fundamento último ni a un diseño óptimo prefijado, sino a una historia viable de acoplamiento estructural bajo una lógica proscriptiva (mantener la integridad del sistema/linaje) en el marco evolutivo de la **deriva natural** y el **[[monismo|monismo natural]]**.
 

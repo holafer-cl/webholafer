@@ -4,7 +4,7 @@ date: 2026-11-30
 date_crecion: 2026-11-08T23:46:48
 author: Fer Díaz-González
 type: glosario
-version: 1.4.2
+version: 1.4.3
 tags:
   - biología
 aliases:
@@ -43,7 +43,7 @@ La relación interdependiente entre ambos dominios constituye la [[cognicion|cog
 > 
 > **Reconocer las limitaciones congnitivas de los seres vivos no es causa para rechazar una realización material (ontológico) independiente del observador**. Efectivamente, la distinción de la realidad (sistema) es una [[accion|acción]] del observador, pero dicha distinción se representa en una existencia material que posee restricciones en sus [[relacion|relaciones]]. Por ejemplo: las fuerzas del átomo, la cadena transportadora de electrones de la mitocondria, o el acto físico de escribir esto mismo en un papel.
 > 
-> Ahora, **sin observador**, el sistema es un [[flujo]] de energía cuantizado que emerge como concentraciones locales de [[materia]] e [[informacion|información]], en distintos niveles de [[acoplamiento]] [[estructura|estructural]] en el [[espacio-tiempo]]; es un dominio que está y es parte del sistema (realidad). Si el observador no fuera parte de un dominio material independiente que lo sostiene y lo restringe, ni siquiera podría hacer la distinción de `realidad` para empezar. Ignorar esa base es un error grave.
+> Ahora, **sin observador**, el sistema es un [[flujo]] de [[energia|energía]] cuantizado que emerge como concentraciones locales de [[materia]], en distintos niveles de [[acoplamiento]] [[estructura|estructural]] en el [[espacio-tiempo]]; es un dominio que está y es parte del sistema (realidad). Si el observador no fuera parte de un dominio material independiente que lo sostiene y lo restringe, ni siquiera podría hacer la distinción de `realidad` para empezar. Ignorar esa base es un error grave.
 > > [!example] Ejemplos aplicados a la vida humana de este zombie teórico:
 > > 1. **En economía y políticas públicas:** Pretender que la escasez material, las leyes de la oferta y la demanda, o los límites termodinámicos de la energía se pueden superar a punta de decreto, ignorando el flujo de recursos físicos y la termodinámica de los sistemas productivos.
 > > 2. **En salud y biomedicina:** Las corrientes que niegan la base material de la patología o la biología evolutiva, creyendo que las enfermedades o los estados fisiológicos se pueden disolver puramente mediante "resignificación discursiva" o actitud mental, ignorando las restricciones como la genética, epigenética o bioquímica.
@@ -53,7 +53,7 @@ La relación interdependiente entre ambos dominios constituye la [[cognicion|cog
 > Por el contrario, mi modelo revisado de Biología Social se soporta en el siguiente axioma, basado en la [[ide_pensamiento-sistemico|visión sistémica de la vida]] y mi propia definición de [[sistema]].
 > > **La realidad es independiente y dependiente del [[observador]].**
 > 
-> En tanto sistema, la realidad es una [[distincion|distinción]] del observador y, basado en el **monismo físico-energético**, define tres dominios de fundamentales de existencia:
+> En tanto sistema, la realidad es una [[distincion|distinción]] del observador y, basado en el **[[monismo|monismo natural]]**, define tres dominios de fundamentales de existencia:
 > - **[[ontologia|Ontológico]]:** [[realizacion|Realización]] material (independiente).
 > - **[[epistemologia|Epistemológico]]:** [[representacion|Representación]] material (dependiente).
 > - **[[metodologia|Metodológico]]:** [[enaccion|Enacción]] procedimental (interdependiente).

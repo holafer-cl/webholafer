@@ -19,8 +19,8 @@ Una rama de la filosofía preocupada por lo que realmente existe, en oposición 
 > [!check] Propuesta teórica: anclaje al sistema
 > Para un [[sistema]], el dominio fundamental de existencia ontológico define la **[[realizacion|realización]] [[materia|material]] del sistema (independiente del observador)**.
 > 
-> - **Operación:** Delimita el [[flujo]] de energía que emerge como concentraciones locales de [[materia]] e [[informacion|información]], en distintos niveles de [[acoplamiento]] [[estructura|estructural]].
-> - **Base:** Es la realización material (físico-energética) en el [[espacio-tiempo]], anterior a cualquier [[distincion|distinción]] [[cognicion|cognitiva]], en base al **monismo físico-energético**.
+> - **Operación:** Delimita el [[flujo]] de [[energia|energía]] que emerge como concentraciones locales de [[materia]] e [[informacion|información]], en distintos niveles de [[acoplamiento]] [[estructura|estructural]].
+> - **Base:** Es la realización material (físico-energética) en el [[espacio-tiempo]], anterior a cualquier [[distincion|distinción]] [[cognicion|cognitiva]], en base al **[[monismo|monismo natural]]**.
 
 > [!note] Desambiguación técnica:
 > En ciencias de la computación, bases de datos y bioinformática (p. ej., *Gene Ontology*), el término se utiliza de forma técnica para referirse a vocabularios controlados y [[modelo|modelos]] semánticos [^2]. Desde un rigor sistémico, dichas aplicaciones no constituyen ontología en sentido estricto, sino herramientas **epistemológicas y metodológicas** (constructos del observador para ordenar distinciones).

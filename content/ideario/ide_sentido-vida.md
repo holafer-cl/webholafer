@@ -44,7 +44,7 @@ Desde la [[ide_pensamiento-sistemico|visión sistémica de la vida]], es un [[si
 
 [^5]: Varela, F., Thompson, E., & Rosch, E. (1991). The Embodied Mind. Cognitive Science and Human Experience. ISBN: 978-84-7432-419-8
 
-Por lo tanto, y desde mi entendimiento como [[agente]], considero que **el sentido fundamental de la vida es vivir y convivir** (un vivir con otro vivir en el entorno). Ser parte del proceso de la [[biologia-social|Biología Social]] [^6], donde al organismo (el vivir) le ocurre el proceso de la vida. Ahora, **cómo se vive y convive** es un asunto, personal y subjetivo, que cada individuo debe resolver por sí mismo. Además, no es un asunto exclusivo, pueden idearse pequeños, medianos y grandes propósitos. Cada uno con su respectivo nivel de complejidad [^7], que dependerá de la cantidad necesaria de energía y tiempo para su logro.
+Por lo tanto, y desde mi entendimiento como [[agente]], considero que **el sentido fundamental de la vida es vivir y convivir** (un vivir con otro vivir en el entorno). Ser parte del proceso de la [[biologia-social|Biología Social]] [^6], donde al organismo (el vivir) le ocurre el proceso de la vida. Ahora, **cómo se vive y convive** es un asunto, personal y subjetivo, que cada individuo debe resolver por sí mismo. Además, no es un asunto exclusivo, pueden idearse pequeños, medianos y grandes propósitos. Cada uno con su respectivo nivel de complejidad [^7], que dependerá de la cantidad necesaria de [[energia|energía]] y tiempo para su logro.
 
 [^6]: Gutiérrez, H. (2010). Biología Social: Una Mirada Sistémica Comprensiva Biológica. MAD, (23), 38–42. [https://doi.org/10.5354/0719-0527.2010.13634](https://revistamad.uchile.cl/index.php/RMAD/article/view/13634/13904)
 

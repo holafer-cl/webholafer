@@ -63,7 +63,7 @@ Lo que permite convertir el enfoque sistémico en una ciencia propiamente dicha 
 Esto puede sonar desalentador, pero durante el último siglo los científicos se han acostumbrado mucho a la naturaleza aproximada del conocimiento científico. De hecho, el que podamos formular **[[modelo|modelos]] y teorías aproximados pero eficaces** para describir una red interminable de fenómenos interconectados, y que seamos capaces de **mejorar nuestras aproximaciones con el tiempo**, ha sido una fuente de confianza y fortaleza en la comunidad científica.
 
 > [!info] Características de los sistemas vivos (vida biológica)
-> 1. Un sistema vivo es abierto material y energéticamente; es una estructura disipativa operando lejos del equilibrio. Existe un flujo continuo de energía y materia a través del sistema.
+> 1. Un sistema vivo es abierto material y energéticamente; es una estructura disipativa operando lejos del equilibrio. Existe un flujo continuo de [[energia|energía]] y materia a través del sistema.
 > 2. Es autoorganizado; su estructura está organizada por las reglas internas del propio sistema.
 > 3. Sus dinámicas son no lineales y pueden incluir la emergencia de un nuevo orden en puntos críticos de inestabilidad.
 > 4. Es operacionalmente cerrado: una red acotada y autopoiética.
