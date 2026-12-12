@@ -16,5 +16,5 @@ En filosofía, aquello que posee una existencia independiente y autosuficiente y
 > [!note] Relación con el modelo de Sistema
 > Vínculo entre la [[ontologia|ontología]] y la [[sistema|sistémica]]: permite distinguir la base de [[energia|energía]] y [[materia]] autosuficiente frente a los [[cambio|cambios]] de [[relacion|relaciones]], [[restriccion|restricciones]] y [[componente|componentes]] que un [[observador]] [[distincion|distingue]] en un [[sistema]].
 
-[^1]: VandenBos, G. R. (Ed.). (2015). *APA dictionary of psychology* (2nd ed.). Washington, D.C., DC: American Psychological Association. ISBN: 978-1-4338-1944-5
+[^1]: VandenBos, G. R. (Ed.). (2015). APA dictionary of psychology (2nd ed.). Substance. Washington, D.C., DC: American Psychological Association. ISBN: 978-1-4338-1944-5
 

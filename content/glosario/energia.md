@@ -20,6 +20,6 @@ Magnitud escalar o propiedad de un [[sistema]] físico definida como la capacida
 
 [^1]: Daintith, J. (1982). Diccionario de física. Energía. Grupo Editorial Norma. ISBN: 84-8276-386-5
 [^2]: Induráin, J. (2006). Diccionario Esencial Física. Energía. Barcelona, Spain: Larousse. ISBN: 970-22-1341-X
-[^3]: Lincoln, R. J., Boxshall, G. A., & Clark, P. F. (2009). Diccionario de Ecología, Evolución y Taxonomía. Energía (2nd ed.; E. C. T. Isoard & A. C. Dominguez Reyes, Trans.). Fondo de Cultura Económica. ISBN: 978-607-16-0041-7
+[^3]: Lincoln, R. J., Boxshall, G. A., & Clark, P. F. (2009). Diccionario de Ecología, Evolución y Taxonomía. Energía. (2nd ed.; E. C. T. Isoard & A. C. Dominguez Reyes, Trans.). Fondo de Cultura Económica. ISBN: 978-607-16-0041-7
 [^4]: Krippendorff, K. (1986). A dictionary of cybernetics. Energy. The American Society for Cybernetics. https://asc-cybernetics.org/publications/Krippendorff/A_Dictionary_of_Cybernetics.pdf
 [^5]: Bertalanffy Center for the Study of Systems Science (2020). Energy. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=ENERGY

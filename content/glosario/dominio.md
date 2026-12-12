@@ -21,7 +21,7 @@ Conjunto delimitado de elementos, estados o transformaciones posibles definido p
 > [!note] Relación con el modelo de Sistema
 > Vínculo entre la [[sistema|sistémica]], la [[cibernetica|cibernética]] y la [[biologia-social|biología social]]: fundamenta la delimitación de los **dominios de existencia** que un [[observador]] [[distincion|distingue]] en un [[sistema]] (**[[ontologia|ontológico]]**, de [[realizacion|realización]] [[materia|material]] independiente del observador; **[[epistemologia|epistemológico]]**, de [[representacion|representación]] material dependiente del observador; y **[[metodologia|metodológico]]**, de [[enaccion|enacción]] procedimental interdependiente), operando cada uno bajo [[restriccion|restricciones]] y clausura propias —no reductibles entre sí—, pero acoplándose en el dominio metodológico y en la [[cognicion|cognición]], como los dominios del **vivir** y el **convivir** en la biología social.
 
-[^1]: Bertalanffy Center for the Study of Systems Science (2020). Domain. In Charles François (Ed.), *International Encyclopedia of Systems and Cybernetics*. Retrieved from http://systemspedia.bcsss.org/?title=ENERGY
+[^1]: Bertalanffy Center for the Study of Systems Science (2020). Domain. In Charles François (Ed.), International Encyclopedia of Systems and Cybernetics. Retrieved from http://systemspedia.bcsss.org/?title=DOMAIN
 [^2]: Krippendorff, K. (1986). *A dictionary of cybernetics*. Domain. The American Society for Cybernetics. https://asc-cybernetics.org/publications/Krippendorff/A_Dictionary_of_Cybernetics.pdf
-[^3]: Daintith, J. (1982). *Diccionario de matemáticas*. Dominio. Grupo Editorial Norma. ISBN: 958-04-0495-X
-[^4]: VandenBos, G. R. (Ed.). (2015). *APA dictionary of psychology* (2nd ed.). Washington, D.C., DC: American Psychological Association. ISBN: 978-1-4338-1944-5
+[^3]: Daintith, J. (1982). Diccionario de matemáticas. Dominio. Grupo Editorial Norma. ISBN: 958-04-0495-X
+[^4]: VandenBos, G. R. (Ed.). (2015). APA dictionary of psychology (2nd ed.). Domain. Washington, D.C., DC: American Psychological Association. ISBN: 978-1-4338-1944-5
