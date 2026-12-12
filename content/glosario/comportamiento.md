@@ -4,7 +4,7 @@ date: 2026-12-01
 date_creacion: 2026-11-25T17:13:16
 author: Fer Díaz-González
 type: glosario
-version: 1.0.1
+version: 1.1.1
 tags:
   - ecología
 aliases:
@@ -41,4 +41,4 @@ Cualquier [[accion|acción]] o [[respuesta]] observable de un [[organismo]]; res
 | **Con propósito / Intencional** (*Purposeful*) | Variable y elegido | Variable y elegido |
 
 > [!note] Relación con el modelo de Biología Social
-> Vínculo entre la [[ecologia|ecología]] y la [[biologia-social|biología social]]: [[distincion|distingue]] la interacción organismo–[[ambiente|entorno]] en lo observable por un [[observador]] y es base para la definición de [[conducta]] en el dominio de existencia fundamental del **convivir**.
+> Vínculo entre la [[ecologia|ecología]] y la [[biologia-social|biología social]]: [[distincion|distingue]] la interacción [[organismo]]–[[ambiente|entorno]] en lo observable por un [[observador]] y es base para la definición de [[conducta]] en el [[dominio]] de existencia del **convivir**.

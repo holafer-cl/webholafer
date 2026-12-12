@@ -17,4 +17,4 @@ aliases:
 [^1]: Colorado, G. G. (2011). Diccionario enciclopédico de bioética. Conductas. Editorial Trillas Sa De Cv. ISBN: 978-607-17-0927-1
 
 > [!note] Relación con el modelo de Biología Social
-> Vínculo entre la [[biologia-social|biología social]] y la [[bioetica|bioética]]: sitúa el [[comportamiento]] en el dominio del **convivir** humano, donde las acciones adquieren dimensión social, moral y jurídica.
+> Vínculo entre la [[biologia-social|biología social]] y la [[bioetica|bioética]]: sitúa el [[comportamiento]] en el [[dominio]] del **convivir** humano, donde las acciones adquieren dimensión social, moral y jurídica.

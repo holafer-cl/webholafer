@@ -29,7 +29,7 @@ A diferencia de la Teoría General de Sistemas clásica, en [[cibernetica|cibern
 > [!check] Propuesta teórica: definición de Sistema
 > > Es la unidad de [[relacion|relaciones]], [[restriccion|restricciones]] y [[componente|componentes]] [[distincion|distinguida]] por un [[observador]] sobre un [[flujo]] de [[energia|energía]] en el [[espacio-tiempo]]. Sin la [[distincion|distinción]] del observador, existe solo el flujo de energía que emerge como concentraciones locales de [[materia]].
 > 
-> Para el observador, y en base al **[[monismo|monismo natural]]**, el sistema se distingue en tres dominios fundamentales de existencia (**Fig.2**):
+> Para el observador, y en base al **[[monismo|monismo natural]]**, el sistema se distingue en tres [[dominio|dominios]] de existencia (**Fig.2**):
 > - **[[ontologia|Ontológico]]**: que define la [[realizacion|realización]] material del sistema (independiente del observador).
 > - **[[epistemologia|Epistemológico]]**: que define la [[representacion|representación]] material del sistema (dependiente del observador).
 > - **[[metodologia|Metodológico]]**: que define la [[enaccion|enacción]] procedimental del sistema (interdependiente).

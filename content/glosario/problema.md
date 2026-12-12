@@ -26,7 +26,7 @@ De manera más precisa, una **situación** $X$ es un **problema** para el **[[ag
 
 [^2]: Barseghyan, H., Patton, P., Dechauffour, G., & Henikoff, C. (2024). What are problems? Philosophical Studies, 181(10), 2755–2777. https://doi.org/10.1007/s11098-024-02201-y
 
-Como ilustro en la **Figura 1**, los criterios necesarios y suficientes del problema operan en dos dominios interrelacionados explícitos que describen a un agente $A$ en situación $X$ con meta $G$ (otra situación). Entendiendo que toda situación es un [[sistema]], los dominios son:
+Como ilustro en la **Figura 1**, los criterios necesarios y suficientes del problema operan en dos [[dominio|dominios]] interrelacionados explícitos que describen a un agente $A$ en situación $X$ con meta $G$ (otra situación). Entendiendo que toda situación es un [[sistema]], los dominios son:
 
 - **[[ontologia|Ontológico]]:** que define la [[realizacion|realización]] [[materia|material]] del sistema.
 - **[[epistemologia|Epistemológico]]:** que define la [[representacion|representación]] material del sistema.

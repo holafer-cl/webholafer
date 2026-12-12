@@ -40,7 +40,7 @@ Desde la [[ide_pensamiento-sistemico|visión sistémica de la vida]], es un [[si
   <img src="ide_sentido-vida_venn-diagram.png" style="max-width: 100%; height: auto;" />
 </div>
 
-**Figura 1. La trilogía de la vida.** La [[estructura]] orgánica y viva (unidad autopoiética) interactúa con el entorno a través de un sensorio de cognición, el cual es un producto específico de su desarrollo y evolución. No tiene sentido considerar a cada uno de estos tres dominios como independientes entre sí. La vida es la sinergia de estos tres dominios, tal como lo implica la noción de la "mente encarnada" (*embodied mind*) [^5].
+**Figura 1. La trilogía de la vida.** La [[estructura]] orgánica y viva (unidad autopoiética) interactúa con el entorno a través de un sensorio de cognición, el cual es un producto específico de su desarrollo y evolución. No tiene sentido considerar a cada uno de estos tres [[dominio|dominios]] como independientes entre sí. La vida es la sinergia de estos tres dominios, tal como lo implica la noción de la "mente encarnada" (*embodied mind*) [^5].
 
 [^5]: Varela, F., Thompson, E., & Rosch, E. (1991). The Embodied Mind. Cognitive Science and Human Experience. ISBN: 978-84-7432-419-8
 

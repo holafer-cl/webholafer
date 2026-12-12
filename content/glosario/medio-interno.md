@@ -18,4 +18,4 @@ Medio interno de un [[sistema]], separado del [[ambiente|entorno]] (*environment
 [^1]: Bertalanffy Center for the Study of Systems Science (2020). Invironment. En C. François (Ed.), *International Encyclopedia of Systems and Cybernetics*. http://systemspedia.bcsss.org/?title=INVIRONMENT
 
 > [!note] Relación con el modelo de Sistema
-> Vínculo entre la [[sistema|sistémica]] y la [[ecologia|ecología]]: [[distincion|distingue]] el dominio interno delimitado frente al [[ambiente|entorno]] en relación con el **vivir**, con realizaciones materiales distintas según la unidad o los sistemas multiagente que un [[observador]] distinga.
+> Vínculo entre la [[sistema|sistémica]] y la [[ecologia|ecología]]: [[distincion|distingue]] el [[dominio]] interno delimitado frente al [[ambiente|entorno]] en relación con el **vivir**, con realizaciones materiales distintas según la unidad o los sistemas multiagente que un [[observador]] distinga.
